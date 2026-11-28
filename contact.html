@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Munni's Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="home">
+
+        <h1>Contact Me</h1>
+
+        <p>Feel free to contact me using the form below.</p>
+
+        <form id="contactForm">
+
+            <label>Full Name:</label><br>
+            <input type="text" name="name"
+            placeholder="Enter your name" required>
+            <br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" name="email"
+            placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male">
+            Male
+
+            <input type="radio" name="gender" value="Female">
+            Female
+            <br><br>
+
+            <label>Choose Your Subject:</label><br>
+
+            <select name="subject" required>
+                <option value="">Select Subject</option>
+                <option>Web Development</option>
+                <option>Programming</option>
+                <option>Other</option>
+            </select>
+
+            <br><br>
+
+            <label>Your Message:</label><br>
+
+            <textarea name="message"
+            placeholder="Write your message"
+            rows="5" required></textarea>
+
+            <br><br>
+
+            <input type="checkbox" required>
+            I agree to submit this form.
+
+            <br><br>
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>Copyright © 2026 Zannatul Ferdoushi Munni</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

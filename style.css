@@ -1,0 +1,142 @@
+
+/* ===== General Design ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f6ff;
+    color: #252746;
+    line-height: 1.7;
+}
+
+/* ===== Navigation ===== */
+header {
+    background: #171936;
+    padding: 22px 8%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b9a5ff;
+}
+
+/* ===== Main Section ===== */
+.home {
+    min-height: 75vh;
+    padding: 70px 10%;
+    background: linear-gradient(135deg, #171936, #38316f, #6946a5);
+    color: white;
+    text-align: center;
+}
+
+.home h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.home h2 {
+    font-size: 25px;
+    color: #c9b8ff;
+    margin: 30px 0 12px;
+}
+
+.home p {
+    max-width: 850px;
+    margin: 12px auto;
+    color: #e7e4f7;
+    font-size: 16px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    margin: 25px 8px 0;
+    padding: 12px 28px;
+    background: #a78bfa;
+    color: #171936;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* ===== Other Sections ===== */
+section:not(.home) {
+    padding: 55px 10%;
+}
+
+section h1,
+section h2 {
+    color: #38316f;
+}
+
+section:not(.home) p {
+    margin: 12px 0;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #171936;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    nav {
+        gap: 15px;
+    }
+
+    .home {
+        padding: 50px 6%;
+    }
+
+    .home h1 {
+        font-size: 28px;
+    }
+
+    .home h2 {
+        font-size: 21px;
+    }
+
+    section:not(.home) {
+        padding: 40px 6%;
+    }
+}
+.profile-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 5px solid #a78bfa;
+    display: block;
+    margin: 0 auto 25px;
+}
